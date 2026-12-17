@@ -13,7 +13,7 @@ I revisited the course code before publishing it, to meet more of the original r
 - **Search loans** by learner name or book title (case-insensitive).
 - **Status line** in the menu: total loans, on loan, overdue.
 - **38 automated tests** (`unittest`, no extra installs): 25 unit tests plus 13 end-to-end tests that drive the real program, including the PS07 and PS09 manual test cases.
-- **GitHub Actions CI** runs the tests on Python 3.9–3.13 for every push and pull request.
+- **GitHub Actions CI** runs the tests on Python 3.10–3.13 for every push and pull request.
 
 ### Changed
 - **The logic is separate from the interface.** The rules moved to `app/library.py` (no `input()`/`print()`), and `app/main.py` only handles the screen.

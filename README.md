@@ -112,7 +112,7 @@ booksmart-library-services/
 │   ├── README.md            # SDLC walkthrough (start here)
 │   ├── AI_ASSISTED_DEVELOPMENT.md
 │   ├── 01-requirements/  …  09-maintenance/   # Original deliverables (.docx, diagrams, code)
-├── .github/workflows/tests.yml   # Runs the tests on every push (Python 3.9–3.13)
+├── .github/workflows/tests.yml   # Runs the tests on every push (Python 3.10–3.13)
 ├── CHANGELOG.md             # v1.0 → v2.0 history, including the bugs found and fixed
 └── LICENSE
 ```
